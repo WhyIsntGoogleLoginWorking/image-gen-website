@@ -1,0 +1,88 @@
+<!-- basic display for a pillow made image and draw + reset buttons -->
+
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My image</title>
+        <style>
+            table {
+                border-collapse: collapse;
+                width: 50%;
+            }
+
+            th, td {
+                text-align: left;
+                padding: 8px;
+            }
+
+            tr:nth-child(even) {
+                background-color: #000000;
+            }
+            tr:nth-child(odd) {
+                background-color: #3f3f3f;
+            }
+
+            th {
+                background-color: #af4caf;
+                color: white;
+            }
+
+            body {
+                background-image: url('https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRKoXB7_KhMSYhOPgxlfrEkASYOILepKgalXUMMuCSgGg&s=10');
+                background-repeat: repeat;
+                background-size: 300px 300px;
+
+                text-align: center;
+                color: white;
+            }
+        </style>
+    </head>
+    <body>
+        <center>
+            <img border="0" src="https://theoldnet.com/images/holidays/halloween/hlwnpmpknani14.gif">
+            <br>
+            <p>
+                <font size="6" color="red">Welcome </font>
+                <font size="6" color="green">To </font>
+                <font size="6" color="blue">My </font>
+                <font size="6" color="orange">Image </font>
+                <font size="6" color="green">Website!</font>
+            </p>
+            <a href="http://www.theoldnet.com/#frombadge" title="Are you tired of this new Internet yet? Time to Get TheOldNet!">
+                                <img src="//theoldnet.com/images/theoldnetanimblur2.gif" width="88" height="31" border=0></a>
+            <br>
+            <br>
+            <img border="0" src="https://theoldnet.com/images/netnow3.gif">
+            <img border="0" src="https://theoldnet.com/images/modern-badges/protonow.gif" alt="Protoweb">
+            <img border="0" src="https://theoldnet.com/images/modern-badges/nekoweb.gif">
+            <a href="https://snesrandom.com"><img border="0" src="https://theoldnet.com/images/modern-badges/snesrandom-purp.gif"></a>
+            <a href="https://retronetwork.net/"><img border="0" src="https://theoldnet.com/images/modern-badges/button_globe_new.gif" alt="Retro Network"></a>
+            <br><br>
+            Made using my amazing web design skills!
+            <br><br>
+
+            <a href="{{ url_for('reset') }}" style="color: white; text-decoration: underline;">Reset</a>
+            <a href="{{ url_for('draw') }}" style="color: white; text-decoration: underline;">Draw</a>
+            <br>
+            <img src="{{ url_for('image') }}" alt="Image" class="img-fluid">
+
+            <br>
+            <img border="0" src="https://theoldnet.com/images/consbar01.gif">
+            <br>
+            I'm still adding new images so check back for more images!
+            <br>
+            <img border="0" src="https://theoldnet.com/images/consbar01.gif">
+            <br>
+            <img border="0" src="https://theoldnet.com/images/iexplorer.gif">
+            <img border="0" src="https://theoldnet.com/images/gc_icon.gif">
+            <img border="0" src="https://theoldnet.com/images/winzip.gif">
+            <img border="0" src="https://theoldnet.com/images/win95.gif">
+            <img border="0" src="https://theoldnet.com/images/w3c.gif">
+            <img border="0" src="https://theoldnet.com/images/frontpg.gif">
+            <br>
+            <img border="0" src="https://theoldnet.com/images/webcrawler.gif">
+            <br>
+            <img border="0" src="https://theoldnet.com/images/lebanner.gif">
+        </center>
+    </body>
+</html>

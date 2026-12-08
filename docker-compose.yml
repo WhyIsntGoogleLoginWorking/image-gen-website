@@ -1,0 +1,8 @@
+services:
+  web:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "5000:3001"
+    volumes:
+      - ./temp-db:/app/temp-db
